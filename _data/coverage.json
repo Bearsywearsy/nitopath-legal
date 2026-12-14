@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-13T01:09:51.641Z",
- "total": 160281,
- "total_text": "160,281",
+ "updated": "2026-12-14T00:53:13.405Z",
+ "total": 160359,
+ "total_text": "160,359",
  "states": 50,
- "areas": 2215,
- "areas_text": "2,215",
+ "areas": 2216,
+ "areas_text": "2,216",
  "ranking": [
   {
    "name": "California",
    "slug": "california",
    "rank": 1,
-   "total": 23210,
-   "total_text": "23,210",
+   "total": 23226,
+   "total_text": "23,226",
    "areas": 131,
    "bar": 100,
    "share": 14.5,
    "busiest": [
     {
      "name": "Los Angeles County",
-     "n": 4247,
-     "n_text": "4,247",
+     "n": 4249,
+     "n_text": "4,249",
      "lat": 34.113,
      "lng": -118.28
     },
@@ -39,8 +39,8 @@
     },
     {
      "name": "Orange County",
-     "n": 1954,
-     "n_text": "1,954",
+     "n": 1956,
+     "n_text": "1,956",
      "lat": 33.773,
      "lng": -117.775
     },
@@ -53,15 +53,15 @@
     },
     {
      "name": "Santa Clara County",
-     "n": 1662,
-     "n_text": "1,662",
+     "n": 1663,
+     "n_text": "1,663",
      "lat": 37.297,
      "lng": -121.861
     },
     {
      "name": "Sacramento County",
-     "n": 1276,
-     "n_text": "1,276",
+     "n": 1283,
+     "n_text": "1,283",
      "lat": 38.684,
      "lng": -121.29
     },
@@ -78,10 +78,10 @@
    "name": "Texas",
    "slug": "texas",
    "rank": 2,
-   "total": 18375,
-   "total_text": "18,375",
+   "total": 18376,
+   "total_text": "18,376",
    "areas": 253,
-   "bar": 79.2,
+   "bar": 79.1,
    "share": 11.5,
    "busiest": [
     {
@@ -114,8 +114,8 @@
     },
     {
      "name": "Montgomery County",
-     "n": 886,
-     "n_text": "886",
+     "n": 887,
+     "n_text": "887",
      "lat": 30.121,
      "lng": -95.363
     },
@@ -146,16 +146,16 @@
    "name": "Georgia",
    "slug": "georgia",
    "rank": 3,
-   "total": 10924,
-   "total_text": "10,924",
+   "total": 10929,
+   "total_text": "10,929",
    "areas": 61,
    "bar": 47.1,
    "share": 6.8,
    "busiest": [
     {
      "name": "DeKalb County",
-     "n": 3291,
-     "n_text": "3,291",
+     "n": 3292,
+     "n_text": "3,292",
      "lat": 33.818,
      "lng": -84.294
     },
@@ -168,16 +168,16 @@
     },
     {
      "name": "Douglas County",
-     "n": 857,
-     "n_text": "857",
+     "n": 858,
+     "n_text": "858",
      "lat": 33.801,
      "lng": -84.64
     },
     {
      "name": "Walton County",
-     "n": 507,
-     "n_text": "507",
-     "lat": 33.79,
+     "n": 509,
+     "n_text": "509",
+     "lat": 33.789,
      "lng": -83.848
     },
     {
@@ -214,8 +214,8 @@
    "name": "Florida",
    "slug": "florida",
    "rank": 4,
-   "total": 10721,
-   "total_text": "10,721",
+   "total": 10723,
+   "total_text": "10,723",
    "areas": 76,
    "bar": 46.2,
    "share": 6.7,
@@ -282,8 +282,8 @@
    "name": "Illinois",
    "slug": "illinois",
    "rank": 5,
-   "total": 8351,
-   "total_text": "8,351",
+   "total": 8357,
+   "total_text": "8,357",
    "areas": 59,
    "bar": 36,
    "share": 5.2,
@@ -304,15 +304,15 @@
     },
     {
      "name": "Lake County",
-     "n": 707,
-     "n_text": "707",
+     "n": 708,
+     "n_text": "708",
      "lat": 42.166,
      "lng": -87.862
     },
     {
      "name": "Winnebago County",
-     "n": 285,
-     "n_text": "285",
+     "n": 287,
+     "n_text": "287",
      "lat": 42.285,
      "lng": -89.085
     },
@@ -339,9 +339,9 @@
     },
     {
      "name": "Champaign County",
-     "n": 203,
-     "n_text": "203",
-     "lat": 40.169,
+     "n": 204,
+     "n_text": "204",
+     "lat": 40.17,
      "lng": -88.244
     }
    ]
@@ -418,8 +418,8 @@
    "name": "New York",
    "slug": "new-york",
    "rank": 7,
-   "total": 5321,
-   "total_text": "5,321",
+   "total": 5323,
+   "total_text": "5,323",
    "areas": 58,
    "bar": 22.9,
    "share": 3.3,
@@ -475,9 +475,9 @@
     },
     {
      "name": "Monroe County",
-     "n": 195,
-     "n_text": "195",
-     "lat": 43.175,
+     "n": 196,
+     "n_text": "196",
+     "lat": 43.176,
      "lng": -77.667
     }
    ]
@@ -554,8 +554,8 @@
    "name": "North Carolina",
    "slug": "north-carolina",
    "rank": 9,
-   "total": 4516,
-   "total_text": "4,516",
+   "total": 4525,
+   "total_text": "4,525",
    "areas": 59,
    "bar": 19.5,
    "share": 2.8,
@@ -569,15 +569,15 @@
     },
     {
      "name": "Wake County",
-     "n": 517,
-     "n_text": "517",
+     "n": 519,
+     "n_text": "519",
      "lat": 35.794,
      "lng": -78.72
     },
     {
      "name": "Gaston County",
-     "n": 265,
-     "n_text": "265",
+     "n": 266,
+     "n_text": "266",
      "lat": 35.264,
      "lng": -81.158
     },
@@ -597,10 +597,10 @@
     },
     {
      "name": "Wilson County",
-     "n": 145,
-     "n_text": "145",
-     "lat": 35.812,
-     "lng": -77.849
+     "n": 146,
+     "n_text": "146",
+     "lat": 35.813,
+     "lng": -77.848
     },
     {
      "name": "Guilford County",
@@ -690,9 +690,9 @@
    "name": "Michigan",
    "slug": "michigan",
    "rank": 11,
-   "total": 3945,
-   "total_text": "3,945",
-   "areas": 59,
+   "total": 3946,
+   "total_text": "3,946",
+   "areas": 60,
    "bar": 17,
    "share": 2.5,
    "busiest": [
@@ -758,8 +758,8 @@
    "name": "Tennessee",
    "slug": "tennessee",
    "rank": 12,
-   "total": 3772,
-   "total_text": "3,772",
+   "total": 3775,
+   "total_text": "3,775",
    "areas": 42,
    "bar": 16.3,
    "share": 2.4,
@@ -962,16 +962,16 @@
    "name": "Alabama",
    "slug": "alabama",
    "rank": 15,
-   "total": 3293,
-   "total_text": "3,293",
+   "total": 3294,
+   "total_text": "3,294",
    "areas": 49,
    "bar": 14.2,
    "share": 2.1,
    "busiest": [
     {
      "name": "Jefferson County",
-     "n": 1124,
-     "n_text": "1,124",
+     "n": 1125,
+     "n_text": "1,125",
      "lat": 33.602,
      "lng": -86.729
     },
@@ -1030,17 +1030,17 @@
    "name": "Colorado",
    "slug": "colorado",
    "rank": 16,
-   "total": 3107,
-   "total_text": "3,107",
+   "total": 3111,
+   "total_text": "3,111",
    "areas": 71,
    "bar": 13.4,
    "share": 1.9,
    "busiest": [
     {
      "name": "Arapahoe County",
-     "n": 962,
-     "n_text": "962",
-     "lat": 39.706,
+     "n": 966,
+     "n_text": "966",
+     "lat": 39.707,
      "lng": -104.859
     },
     {
@@ -1098,8 +1098,8 @@
    "name": "Arizona",
    "slug": "arizona",
    "rank": 17,
-   "total": 3041,
-   "total_text": "3,041",
+   "total": 3042,
+   "total_text": "3,042",
    "areas": 72,
    "bar": 13.1,
    "share": 1.9,
@@ -1113,9 +1113,9 @@
     },
     {
      "name": "Pima County",
-     "n": 458,
-     "n_text": "458",
-     "lat": 32.229,
+     "n": 459,
+     "n_text": "459",
+     "lat": 32.23,
      "lng": -110.922
     },
     {
@@ -1166,8 +1166,8 @@
    "name": "Washington",
    "slug": "washington",
    "rank": 18,
-   "total": 2964,
-   "total_text": "2,964",
+   "total": 2965,
+   "total_text": "2,965",
    "areas": 57,
    "bar": 12.8,
    "share": 1.8,
@@ -1302,8 +1302,8 @@
    "name": "Louisiana",
    "slug": "louisiana",
    "rank": 20,
-   "total": 2536,
-   "total_text": "2,536",
+   "total": 2539,
+   "total_text": "2,539",
    "areas": 45,
    "bar": 10.9,
    "share": 1.6,
@@ -1317,8 +1317,8 @@
     },
     {
      "name": "Orleans",
-     "n": 448,
-     "n_text": "448",
+     "n": 449,
+     "n_text": "449",
      "lat": 29.928,
      "lng": -90.135
     },
@@ -1642,18 +1642,25 @@
    "name": "South Carolina",
    "slug": "south-carolina",
    "rank": 25,
-   "total": 2144,
-   "total_text": "2,144",
+   "total": 2149,
+   "total_text": "2,149",
    "areas": 32,
-   "bar": 9.2,
+   "bar": 9.3,
    "share": 1.3,
    "busiest": [
     {
      "name": "Greenville County",
-     "n": 307,
-     "n_text": "307",
+     "n": 308,
+     "n_text": "308",
      "lat": 34.827,
      "lng": -82.297
+    },
+    {
+     "name": "Richland County",
+     "n": 237,
+     "n_text": "237",
+     "lat": 34.072,
+     "lng": -81.143
     },
     {
      "name": "Charleston County",
@@ -1661,13 +1668,6 @@
      "n_text": "193",
      "lat": 32.882,
      "lng": -80.091
-    },
-    {
-     "name": "Lexington County",
-     "n": 181,
-     "n_text": "181",
-     "lat": 34.066,
-     "lng": -81.137
     },
     {
      "name": "Horry County",
@@ -1698,11 +1698,11 @@
      "lng": -80.348
     },
     {
-     "name": "Richland County",
-     "n": 116,
-     "n_text": "116",
-     "lat": 34.151,
-     "lng": -80.842
+     "name": "Berkeley County",
+     "n": 106,
+     "n_text": "106",
+     "lat": 33.083,
+     "lng": -80.151
     }
    ]
   },
@@ -1710,8 +1710,8 @@
    "name": "Maryland",
    "slug": "maryland",
    "rank": 26,
-   "total": 2003,
-   "total_text": "2,003",
+   "total": 2004,
+   "total_text": "2,004",
    "areas": 13,
    "bar": 8.6,
    "share": 1.2,
@@ -1732,9 +1732,9 @@
     },
     {
      "name": "Montgomery County",
-     "n": 212,
-     "n_text": "212",
-     "lat": 39.193,
+     "n": 213,
+     "n_text": "213",
+     "lat": 39.192,
      "lng": -77.225
     },
     {
@@ -1778,8 +1778,8 @@
    "name": "Oklahoma",
    "slug": "oklahoma",
    "rank": 27,
-   "total": 1738,
-   "total_text": "1,738",
+   "total": 1741,
+   "total_text": "1,741",
    "areas": 48,
    "bar": 7.5,
    "share": 1.1,
@@ -1800,17 +1800,17 @@
     },
     {
      "name": "Okmulgee County",
-     "n": 64,
-     "n_text": "64",
-     "lat": 35.849,
-     "lng": -95.907
+     "n": 65,
+     "n_text": "65",
+     "lat": 35.85,
+     "lng": -95.906
     },
     {
      "name": "Ottawa County",
-     "n": 53,
-     "n_text": "53",
-     "lat": 36.888,
-     "lng": -94.779
+     "n": 55,
+     "n_text": "55",
+     "lat": 36.883,
+     "lng": -94.776
     },
     {
      "name": "Comanche County",
@@ -1846,8 +1846,8 @@
    "name": "Arkansas",
    "slug": "arkansas",
    "rank": 28,
-   "total": 1484,
-   "total_text": "1,484",
+   "total": 1490,
+   "total_text": "1,490",
    "areas": 45,
    "bar": 6.4,
    "share": 0.9,
@@ -1868,10 +1868,10 @@
     },
     {
      "name": "Crittenden County",
-     "n": 149,
-     "n_text": "149",
-     "lat": 35.154,
-     "lng": -90.083
+     "n": 155,
+     "n_text": "155",
+     "lat": 35.155,
+     "lng": -90.087
     },
     {
      "name": "Craighead County",
@@ -1914,8 +1914,8 @@
    "name": "Massachusetts",
    "slug": "massachusetts",
    "rank": 29,
-   "total": 1382,
-   "total_text": "1,382",
+   "total": 1384,
+   "total_text": "1,384",
    "areas": 15,
    "bar": 6,
    "share": 0.9,
@@ -1943,8 +1943,8 @@
     },
     {
      "name": "Norfolk County",
-     "n": 149,
-     "n_text": "149",
+     "n": 151,
+     "n_text": "151",
      "lat": 42.254,
      "lng": -70.941
     },
@@ -1982,10 +1982,10 @@
    "name": "Mississippi",
    "slug": "mississippi",
    "rank": 30,
-   "total": 1241,
-   "total_text": "1,241",
+   "total": 1243,
+   "total_text": "1,243",
    "areas": 46,
-   "bar": 5.3,
+   "bar": 5.4,
    "share": 0.8,
    "busiest": [
     {
@@ -2011,10 +2011,10 @@
     },
     {
      "name": "Jackson County",
-     "n": 91,
-     "n_text": "91",
-     "lat": 30.416,
-     "lng": -88.816
+     "n": 93,
+     "n_text": "93",
+     "lat": 30.415,
+     "lng": -88.81
     },
     {
      "name": "Forrest County",
@@ -2189,7 +2189,7 @@
    "total": 1149,
    "total_text": "1,149",
    "areas": 58,
-   "bar": 5,
+   "bar": 4.9,
    "share": 0.7,
    "busiest": [
     {
@@ -2254,8 +2254,8 @@
    "name": "Connecticut",
    "slug": "connecticut",
    "rank": 34,
-   "total": 1107,
-   "total_text": "1,107",
+   "total": 1108,
+   "total_text": "1,108",
    "areas": 7,
    "bar": 4.8,
    "share": 0.7,
@@ -2290,10 +2290,10 @@
     },
     {
      "name": "Litchfield County",
-     "n": 31,
-     "n_text": "31",
-     "lat": 41.609,
-     "lng": -73.078
+     "n": 32,
+     "n_text": "32",
+     "lat": 41.608,
+     "lng": -73.077
     }
    ]
   },
@@ -2369,8 +2369,8 @@
    "name": "Oregon",
    "slug": "oregon",
    "rank": 36,
-   "total": 785,
-   "total_text": "785",
+   "total": 786,
+   "total_text": "786",
    "areas": 30,
    "bar": 3.4,
    "share": 0.5,
@@ -2405,10 +2405,10 @@
     },
     {
      "name": "Jackson County",
-     "n": 84,
-     "n_text": "84",
+     "n": 85,
+     "n_text": "85",
      "lat": 42.343,
-     "lng": -122.851
+     "lng": -122.852
     },
     {
      "name": "Douglas County",
@@ -2505,16 +2505,16 @@
    "name": "Delaware",
    "slug": "delaware",
    "rank": 38,
-   "total": 661,
-   "total_text": "661",
+   "total": 663,
+   "total_text": "663",
    "areas": 4,
-   "bar": 2.8,
+   "bar": 2.9,
    "share": 0.4,
    "busiest": [
     {
      "name": "New Castle County",
-     "n": 510,
-     "n_text": "510",
+     "n": 398,
+     "n_text": "398",
      "lat": 39.732,
      "lng": -75.636
     },
@@ -2524,6 +2524,13 @@
      "n_text": "151",
      "lat": 38.703,
      "lng": -75.197
+    },
+    {
+     "name": "Kent County",
+     "n": 114,
+     "n_text": "114",
+     "lat": 39.298,
+     "lng": -75.631
     }
    ]
   },
