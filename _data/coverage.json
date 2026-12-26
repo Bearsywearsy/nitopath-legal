@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T16:34:06.136Z",
- "total": 162130,
- "total_text": "162,130",
+ "updated": "2026-12-26T15:41:44.222Z",
+ "total": 162172,
+ "total_text": "162,172",
  "states": 50,
  "areas": 2223,
  "areas_text": "2,223",
@@ -10,23 +10,23 @@
    "name": "California",
    "slug": "california",
    "rank": 1,
-   "total": 23394,
-   "total_text": "23,394",
+   "total": 23399,
+   "total_text": "23,399",
    "areas": 131,
    "bar": 100,
    "share": 14.4,
    "busiest": [
     {
      "name": "Los Angeles County",
-     "n": 4287,
-     "n_text": "4,287",
+     "n": 4289,
+     "n_text": "4,289",
      "lat": 34.113,
      "lng": -118.28
     },
     {
      "name": "Alameda County",
-     "n": 3328,
-     "n_text": "3,328",
+     "n": 3329,
+     "n_text": "3,329",
      "lat": 37.749,
      "lng": -122.281
     },
@@ -60,8 +60,8 @@
     },
     {
      "name": "Sacramento County",
-     "n": 1308,
-     "n_text": "1,308",
+     "n": 1309,
+     "n_text": "1,309",
      "lat": 38.684,
      "lng": -121.288
     },
@@ -78,16 +78,16 @@
    "name": "Texas",
    "slug": "texas",
    "rank": 2,
-   "total": 18448,
-   "total_text": "18,448",
+   "total": 18452,
+   "total_text": "18,452",
    "areas": 253,
    "bar": 78.9,
    "share": 11.4,
    "busiest": [
     {
      "name": "Harris County",
-     "n": 4835,
-     "n_text": "4,835",
+     "n": 4836,
+     "n_text": "4,836",
      "lat": 29.736,
      "lng": -95.317
     },
@@ -107,8 +107,8 @@
     },
     {
      "name": "Collin County",
-     "n": 1091,
-     "n_text": "1,091",
+     "n": 1092,
+     "n_text": "1,092",
      "lat": 33.154,
      "lng": -96.783
     },
@@ -146,16 +146,16 @@
    "name": "Georgia",
    "slug": "georgia",
    "rank": 3,
-   "total": 10988,
-   "total_text": "10,988",
+   "total": 10991,
+   "total_text": "10,991",
    "areas": 61,
    "bar": 47,
    "share": 6.8,
    "busiest": [
     {
      "name": "DeKalb County",
-     "n": 3319,
-     "n_text": "3,319",
+     "n": 3320,
+     "n_text": "3,320",
      "lat": 33.818,
      "lng": -84.294
     },
@@ -214,8 +214,8 @@
    "name": "Florida",
    "slug": "florida",
    "rank": 4,
-   "total": 10800,
-   "total_text": "10,800",
+   "total": 10801,
+   "total_text": "10,801",
    "areas": 76,
    "bar": 46.2,
    "share": 6.7,
@@ -236,8 +236,8 @@
     },
     {
      "name": "Palm Beach County",
-     "n": 622,
-     "n_text": "622",
+     "n": 623,
+     "n_text": "623",
      "lat": 26.713,
      "lng": -80.097
     },
@@ -282,16 +282,16 @@
    "name": "Illinois",
    "slug": "illinois",
    "rank": 5,
-   "total": 8525,
-   "total_text": "8,525",
+   "total": 8532,
+   "total_text": "8,532",
    "areas": 59,
-   "bar": 36.4,
+   "bar": 36.5,
    "share": 5.3,
    "busiest": [
     {
      "name": "Cook County",
-     "n": 3551,
-     "n_text": "3,551",
+     "n": 3558,
+     "n_text": "3,558",
      "lat": 41.821,
      "lng": -87.763
     },
@@ -418,16 +418,16 @@
    "name": "New York",
    "slug": "new-york",
    "rank": 7,
-   "total": 5440,
-   "total_text": "5,440",
+   "total": 5441,
+   "total_text": "5,441",
    "areas": 58,
    "bar": 23.3,
    "share": 3.4,
    "busiest": [
     {
      "name": "Queens County",
-     "n": 1879,
-     "n_text": "1,879",
+     "n": 1880,
+     "n_text": "1,880",
      "lat": 40.748,
      "lng": -73.833
     },
@@ -486,8 +486,8 @@
    "name": "Pennsylvania",
    "slug": "pennsylvania",
    "rank": 8,
-   "total": 5076,
-   "total_text": "5,076",
+   "total": 5077,
+   "total_text": "5,077",
    "areas": 41,
    "bar": 21.7,
    "share": 3.1,
@@ -543,9 +543,9 @@
     },
     {
      "name": "Carbon County",
-     "n": 190,
-     "n_text": "190",
-     "lat": 40.811,
+     "n": 191,
+     "n_text": "191",
+     "lat": 40.812,
      "lng": -75.776
     }
    ]
@@ -554,8 +554,8 @@
    "name": "North Carolina",
    "slug": "north-carolina",
    "rank": 9,
-   "total": 4550,
-   "total_text": "4,550",
+   "total": 4551,
+   "total_text": "4,551",
    "areas": 59,
    "bar": 19.4,
    "share": 2.8,
@@ -583,9 +583,9 @@
     },
     {
      "name": "Iredell County",
-     "n": 219,
-     "n_text": "219",
-     "lat": 35.707,
+     "n": 220,
+     "n_text": "220",
+     "lat": 35.708,
      "lng": -80.785
     },
     {
@@ -622,16 +622,16 @@
    "name": "Michigan",
    "slug": "michigan",
    "rank": 10,
-   "total": 4050,
-   "total_text": "4,050",
+   "total": 4051,
+   "total_text": "4,051",
    "areas": 62,
    "bar": 17.3,
    "share": 2.5,
    "busiest": [
     {
      "name": "Wayne County",
-     "n": 1484,
-     "n_text": "1,484",
+     "n": 1485,
+     "n_text": "1,485",
      "lat": 42.34,
      "lng": -83.215
     },
@@ -758,8 +758,8 @@
    "name": "Tennessee",
    "slug": "tennessee",
    "rank": 12,
-   "total": 3805,
-   "total_text": "3,805",
+   "total": 3809,
+   "total_text": "3,809",
    "areas": 42,
    "bar": 16.3,
    "share": 2.3,
@@ -787,9 +787,9 @@
     },
     {
      "name": "Washington County",
-     "n": 327,
-     "n_text": "327",
-     "lat": 36.331,
+     "n": 331,
+     "n_text": "331",
+     "lat": 36.332,
      "lng": -82.357
     },
     {
@@ -894,16 +894,16 @@
    "name": "Alabama",
    "slug": "alabama",
    "rank": 14,
-   "total": 3329,
-   "total_text": "3,329",
+   "total": 3330,
+   "total_text": "3,330",
    "areas": 49,
    "bar": 14.2,
    "share": 2.1,
    "busiest": [
     {
      "name": "Jefferson County",
-     "n": 1152,
-     "n_text": "1,152",
+     "n": 1153,
+     "n_text": "1,153",
      "lat": 33.602,
      "lng": -86.73
     },
@@ -1030,16 +1030,16 @@
    "name": "Colorado",
    "slug": "colorado",
    "rank": 16,
-   "total": 3130,
-   "total_text": "3,130",
+   "total": 3131,
+   "total_text": "3,131",
    "areas": 71,
    "bar": 13.4,
    "share": 1.9,
    "busiest": [
     {
      "name": "Arapahoe County",
-     "n": 976,
-     "n_text": "976",
+     "n": 977,
+     "n_text": "977",
      "lat": 39.707,
      "lng": -104.859
     },
@@ -1642,8 +1642,8 @@
    "name": "South Carolina",
    "slug": "south-carolina",
    "rank": 25,
-   "total": 2157,
-   "total_text": "2,157",
+   "total": 2160,
+   "total_text": "2,160",
    "areas": 32,
    "bar": 9.2,
    "share": 1.3,
@@ -1678,17 +1678,17 @@
     },
     {
      "name": "Anderson County",
-     "n": 147,
-     "n_text": "147",
-     "lat": 34.698,
-     "lng": -82.717
+     "n": 149,
+     "n_text": "149",
+     "lat": 34.695,
+     "lng": -82.719
     },
     {
      "name": "Beaufort County",
-     "n": 123,
-     "n_text": "123",
-     "lat": 32.289,
-     "lng": -80.83
+     "n": 124,
+     "n_text": "124",
+     "lat": 32.29,
+     "lng": -80.829
     },
     {
      "name": "Sumter County",
@@ -1710,10 +1710,10 @@
    "name": "Maryland",
    "slug": "maryland",
    "rank": 26,
-   "total": 2069,
-   "total_text": "2,069",
+   "total": 2072,
+   "total_text": "2,072",
    "areas": 13,
-   "bar": 8.8,
+   "bar": 8.9,
    "share": 1.3,
    "busiest": [
     {
@@ -1725,8 +1725,8 @@
     },
     {
      "name": "Prince George's County",
-     "n": 610,
-     "n_text": "610",
+     "n": 613,
+     "n_text": "613",
      "lat": 38.895,
      "lng": -76.864
     },
@@ -1914,16 +1914,16 @@
    "name": "Massachusetts",
    "slug": "massachusetts",
    "rank": 29,
-   "total": 1390,
-   "total_text": "1,390",
+   "total": 1393,
+   "total_text": "1,393",
    "areas": 15,
-   "bar": 5.9,
+   "bar": 6,
    "share": 0.9,
    "busiest": [
     {
      "name": "Suffolk County",
-     "n": 464,
-     "n_text": "464",
+     "n": 467,
+     "n_text": "467",
      "lat": 42.283,
      "lng": -71.147
     },
@@ -1982,18 +1982,18 @@
    "name": "Mississippi",
    "slug": "mississippi",
    "rank": 30,
-   "total": 1245,
-   "total_text": "1,245",
+   "total": 1246,
+   "total_text": "1,246",
    "areas": 46,
    "bar": 5.3,
    "share": 0.8,
    "busiest": [
     {
      "name": "Hinds County",
-     "n": 231,
-     "n_text": "231",
+     "n": 232,
+     "n_text": "232",
      "lat": 32.329,
-     "lng": -90.165
+     "lng": -90.166
     },
     {
      "name": "DeSoto County",
@@ -2322,8 +2322,8 @@
    "name": "Connecticut",
    "slug": "connecticut",
    "rank": 35,
-   "total": 1121,
-   "total_text": "1,121",
+   "total": 1123,
+   "total_text": "1,123",
    "areas": 7,
    "bar": 4.8,
    "share": 0.7,
@@ -2358,10 +2358,10 @@
     },
     {
      "name": "Litchfield County",
-     "n": 32,
-     "n_text": "32",
-     "lat": 41.608,
-     "lng": -73.077
+     "n": 34,
+     "n_text": "34",
+     "lat": 41.605,
+     "lng": -73.075
     }
    ]
   },
